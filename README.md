@@ -1,117 +1,51 @@
+# Bhumika Patidar
 
-# Hi 👋, I'm Bhumika Patidar
+**Junior MERN Stack Developer | React, Node.js, Express, MongoDB**
 
-### Junior MERN Stack Developer | Full Stack Web Developer
+Computer Science and Engineering graduate (B.Tech, 2026) based in Indore. I build full-stack web applications with REST APIs, authentication, role-based access and real-time updates. I am looking for Junior MERN Stack, Full Stack or Software Developer roles in Indore or remote.
 
-I am a Computer Science graduate passionate about building responsive and user-friendly web applications using the MERN Stack.
+## Featured Projects
 
----
+### WorkSphere: Multi-Company Management Platform
+Companies share one platform, and each gets a private workspace for people, projects and daily operations.
 
-## 👩‍💻 About Me
+- Tenant isolation enforced in the API using the logged-in user's company ID
+- Role-based access for platform admin, company admin, project manager and employee
+- Real-time chat and notifications with Socket.IO
+- API tests covering authentication, tenant isolation and role permissions
 
-- 🎓 B.Tech in Computer Science and Engineering (CSE).
-- 💻 Interested in Full Stack Web Development.
-- 🌱 Continuously improving my skills in React.js, Node.js and MongoDB.
-- 🚀 Building practical full-stack applications using MERN technologies.
-- 🎯 Looking for Junior MERN Stack Developer and Full Stack Developer opportunities.
-- 📍 Based in Indore, Madhya Pradesh, India.
+**Stack:** React, Node.js, Express, MongoDB, Mongoose, Socket.IO, JWT
+[Source code](https://github.com/BHUMIKAPATIDAR-PROG/WorkSphere) | [Live demo](https://worksphere-rosy-zeta.vercel.app)
 
----
+### Yatrika: Bus Booking Platform
+Search buses, hold seats on a live seat map, pay, download an e-ticket and cancel with a time-based refund.
 
-## 🛠️ Technical Skills
+- Atomic per-seat locking to prevent double booking
+- Razorpay integration with server-side signature verification, plus a simulated demo payment mode
+- PDF e-ticket with QR code and an admin dashboard
+- Request validation with Zod and a CI workflow with GitHub Actions
 
-### Frontend Development
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- React.js
-- React Router
-- Context API
-- Axios
+**Stack:** React, Node.js, Express, MongoDB, Mongoose, Socket.IO, JWT, Razorpay
+[Source code](https://github.com/BHUMIKAPATIDAR-PROG/Yatrika-) | [Live demo](https://yatrika-3okp.onrender.com)
 
-### Backend Development
-- Node.js
-- Express.js
-- REST API Development
-- Socket.IO
-- JWT Authentication
-- bcrypt
-- Role-Based Access Control
+## Technical Skills
 
-### Database
-- MongoDB
-- Mongoose
+| Area | Skills |
+|---|---|
+| Languages | JavaScript (ES6+), HTML5, CSS3 |
+| Frontend | React.js, React Router, Context API |
+| Backend | Node.js, Express.js, REST APIs, Socket.IO |
+| Database | MongoDB, Mongoose |
+| Security | JWT authentication, bcrypt, role-based access control |
+| Tools | Git, GitHub, Postman, Jest, Supertest |
+| Deployment | Render, Vercel, MongoDB Atlas |
 
-### Testing and Tools
-- Jest
-- Supertest
-- Postman
-- Git
-- GitHub
-- Docker
+## Training and Internship
 
-### Deployment
-- Render
-- Vercel
-- MongoDB Atlas
+- MERN Stack Development Training, YPSILON IT Solutions
+- Web Development Internship, Prodigy InfoTech
 
----
+## Contact
 
-## 🚀 Featured Projects
-
-### 1. WorkSphere – Multi-Tenant Company Management Platform
-
-A company management application designed to support multiple companies with separate data access.
-
-**Key Features**
-- Multi-company data isolation.
-- Role-based access for different user levels.
-- Employee, project and task management.
-- Real-time chat and notifications using Socket.IO.
-- JWT-based authentication and backend authorization.
-
-**Technologies:** React.js, Node.js, Express.js, MongoDB, Socket.IO
-
-🔗 [GitHub Repository](https://github.com/BHUMIKAPATIDAR-PROG/Worksphere)
-
-🌐 [Live Demo](https://worksphere-rosy-zeta.vercel.app)
-
----
-
-### 2. Yatrika – Online Bus Booking Platform
-
-A full-stack bus booking application with bus search, seat selection and booking management.
-
-**Key Features**
-- Bus search and seat selection.
-- Booking and cancellation workflow.
-- E-ticket generation with QR code.
-- Admin dashboard and seat availability management.
-- Demo payment workflow.
-
-**Technologies:** React.js, Node.js, Express.js, MongoDB
-
-🔗 [GitHub Repository](https://github.com/BHUMIKAPATIDAR-PROG/Yatrika-)
-
-🌐 [Live Demo](https://yatrika-3okp.onrender.com)
-
----
-
-## 📜 Training & Certifications
-
-- MERN Stack Development Training – YPSILON IT Solutions.
-- Web Development Internship – Prodigy InfoTech.
-
----
-
-## 📫 Connect With Me
-
-- **Email:** [bhumikapatidar28025@gmail.com](mailto:bhumikapatidar28025@gmail.com)
-- **LinkedIn:** [Bhumika Patidar](https://linkedin.com/in/bhumika-patidar-297666428)
-- **GitHub:** [BHUMIKAPATIDAR-PROG](https://github.com/BHUMIKAPATIDAR-PROG)
-
----
-
-<p align="center">
-  <i>Always learning, building and improving.</i>
-</p>
+- Email: [bhumikapatidar28025@gmail.com](mailto:bhumikapatidar28025@gmail.com)
+- LinkedIn: [bhumika-patidar](https://linkedin.com/in/bhumika-patidar-297666428)
